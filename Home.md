@@ -5,4 +5,4 @@ Welcome to the health4life wiki!
 - **Krav**, se [länk](https://github.com/TheodorKudryk/health4life/wiki/3-Krav)
 - **Arkitektur**, se [länk](https://github.com/TheodorKudryk/health4life/wiki/4-Arkitektur)
 - **Design-utveckling-implementation-drift, se [länk]()
--**Test**, se [länk]()
+- **Test**, se [länk]()
