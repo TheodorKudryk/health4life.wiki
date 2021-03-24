@@ -1,1 +1,1 @@
-Hej här är en vision
+Visionen med denna webapplikation är att förse användaren med en webapp som kan hjälpa användaren med att uppnå sina mål när det kommer till hälsa och träning. Vi anser att det kan vara användbart för användaren så att hen kan få en bättre inblick i sina egna vanor kring motion och träning för att utifrån det kunna resonera och göra mer medvetna val till hur hen ska kunna leva ett hälsosamt liv
