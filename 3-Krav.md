@@ -7,3 +7,7 @@ Kunna demonstrera hur många steg en användare gått under ett specifikt dygn s
 ![use case 2](https://github.com/TheodorKudryk/health4life/blob/main/Wiki-files/use%20case%202(1).jpeg)
 
 ### Icke-funktionella krav
+
+* Kapacitet för 200 användare
+* Säkert
+* bra kontakt med emulator
