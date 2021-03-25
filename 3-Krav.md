@@ -4,3 +4,4 @@ Kunna demonstrera hur många steg en användare gått under ett specifikt dygn s
 
 ### Användningsfallsmodell(Funktionella krav)
 ![use case 1](https://github.com/TheodorKudryk/health4life/blob/main/Wiki-files/Use%20case%201.jpeg)
+![use case 2](https://github.com/TheodorKudryk/health4life/blob/main/Wiki-files/Use%20case%202.jpeg)
