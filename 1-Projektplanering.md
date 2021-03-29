@@ -12,4 +12,7 @@ Projektet består av fem iterationer som alla avslutas med en sprintdemo.
 
 ### Arbetsroller
 * Projektledare - Leo Hjulström
-* Arkitekt - Jacob
+* Arkitekt - Jacob Dwyer
+* Krav/Kundansvarig - Theodor Kudryk
+* Testansvarig - Matilda Qvick
+* Utvecklingsansvarig - Sara Bertse
