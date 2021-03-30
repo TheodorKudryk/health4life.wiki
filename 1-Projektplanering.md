@@ -1,6 +1,6 @@
 # Projekplanering
 Här beskrivs projektets planering.
-En mer noggrann beskrivning finns i ett projektdefinition-dokument, se länk.
+En mer noggrann beskrivning finns i ett projektdefinition-dokument, se [länk](https://docs.google.com/document/d/1VI_QdrnnVjMLbdvzSSZ45uOpLdnO41ko/edit).
 
 ### Iterationer
 Projektet består av fyra iterationer som alla avslutas med en sprintdemo, samt en "egen" iteration.
