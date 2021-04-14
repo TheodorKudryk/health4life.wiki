@@ -8,7 +8,7 @@ Kunna demonstrera hur många steg en användare gått under ett specifikt dygn s
 * kunna lägga till ens vikt i kg
 * kunna lägga till ens blodtryck
 * kunna ställa in poängmål och viktenhet
-![](https://github.com/TheodorKudryk/health4life/blob/main/Wiki-files/Use%20case.png)
+![](https://github.com/TheodorKudryk/health4life/blob/main/Wiki-files/Use%20case%20update.jpeg)
 
 ### Icke-funktionella krav
 
