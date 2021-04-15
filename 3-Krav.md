@@ -14,4 +14,4 @@ Kunna demonstrera hur många steg en användare gått under ett specifikt dygn s
 
 * Kapacitet för 200 användare
 * Användardatan är krypterad så att informationen inte läcker ut till oönskade individer.
-* bra kontakt med emulator
+* låg fördröjning mellan emulator och hemsida.
