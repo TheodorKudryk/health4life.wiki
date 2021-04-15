@@ -13,5 +13,5 @@ Kunna demonstrera hur många steg en användare gått under ett specifikt dygn s
 ### Icke-funktionella krav
 
 * Kapacitet för 200 användare
-* Säkert
+* Användar datan är krypterad så att informationen inte läcker ut till oönskade individer.
 * bra kontakt med emulator
