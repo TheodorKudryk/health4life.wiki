@@ -46,11 +46,13 @@ För att ta fram våra krav samt en prioriteringslista så har vi använt oss ut
 * kunna lägga till viktmål
 * kunna lägga till födelseår
 * kunna lägga till ens puls
-* kunna ställa in poängmål och viktenhet
+* kunna se sin estimerade kaloriförbrukning per dag
+* kunna se sitt BMR
 ![](https://github.com/TheodorKudryk/health4life/blob/main/Wiki-files/Use%20case%20update.jpeg)
 
 ### Icke-funktionella krav
 
 * Kapacitet för 200 användare
-* Användardatan är krypterad så att informationen inte läcker ut till oönskade individer.
-* låg fördröjning mellan emulator och hemsida.
+* Användardatan är krypterad så att informationen inte läcker ut till oönskade individer
+* låg fördröjning mellan databas och hemsida
+* spara profilsdata åt användare
