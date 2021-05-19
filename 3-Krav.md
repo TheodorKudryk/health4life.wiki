@@ -4,6 +4,7 @@ Kunna demonstrera hur många steg en användare gått under ett specifikt dygn s
 För att ta fram våra krav samt en prioriteringslista så har vi använt oss utav MoSCoW modellen där bokstäverna står för M - Must have S - Should have C - Could have W - Won't have. 
 
 ***
+## MoSCoWs delar
 
 ###  M
 - beräkna kalorier
