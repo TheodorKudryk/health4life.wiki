@@ -7,14 +7,20 @@ För att ta fram våra krav samt en prioriteringslista så har vi använt oss ut
 ## MoSCoWs delar
 
 ###  M
-- beräkna kalorier
+- räkna steg
+- Simpel kaloriberäkning baserat på steg
 - skapa en profil åt användaren med mål
 - skapa en steg emulerande server
 - vänlista
 - Inloggningsida
 - skapa och bjuda folk till event
+- webapplikation och databas har en stabilanslutning mellan varandra utan någon större fördröjning
 
-
+### S
+- utöka kaloriberäkning baserat på profildata(vikt, aktivitetsnivå, mål m.m.) och steg
+- Skapa en puls emulerande server
+- acceptera och avböja vänförfrågningar
+-
 
 ***
 
