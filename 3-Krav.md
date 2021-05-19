@@ -48,7 +48,7 @@ För att ta fram våra krav samt en prioriteringslista så har vi använt oss ut
 * kunna lägga till ens puls
 * kunna se sin estimerade kaloriförbrukning per dag
 * kunna se sitt BMR
-![](https://github.com/TheodorKudryk/health4life/blob/main/Wiki-files/Use%20case%20update.jpeg)
+![](https://github.com/TheodorKudryk/health4life/blob/main/Wiki-files/Use%20case%20upade(1).png)
 
 ### Icke-funktionella krav
 
