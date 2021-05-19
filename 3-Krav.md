@@ -4,12 +4,12 @@ Kunna demonstrera hur många steg en användare gått under ett specifikt dygn s
 För att ta fram våra krav samt en prioriteringslista så har vi använt oss utav MoSCoW modellen där bokstäverna står för M - Must have S - Should have C - Could have W - Won't have. 
 
 ###  M
-*beräkna kalorier
-*skapa en profil åt användaren med mål
-*skapa en steg emulerande server
-*vänlista
-*Inloggningsida
-*skapa och bjuda folk till event
+* beräkna kalorier
+* skapa en profil åt användaren med mål
+* skapa en steg emulerande server
+* vänlista
+* Inloggningsida
+* skapa och bjuda folk till event
 
 
 
