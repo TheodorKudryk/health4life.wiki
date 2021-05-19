@@ -35,8 +35,16 @@ För att ta fram våra krav samt en prioriteringslista så har vi använt oss ut
 
 ### Användningsfallsmodell(Funktionella krav)
 * kunna skapa en profil
-* kunna lägga till poäng i poängsystem
+* kunna lägga till kalorier i kalorisystemet
+* kunna ta bort kalorier i kalorisystemet
 * kunna lägga till ens vikt i kg
+* kunna lägga till namn
+* kunna lägga till längd
+* kunna lägga till vikt
+* kunna lägga till kön
+* kunna lägga till aktivitetsnivå
+* kunna lägga till viktmål
+* kunna lägga till födelseår
 * kunna lägga till ens puls
 * kunna ställa in poängmål och viktenhet
 ![](https://github.com/TheodorKudryk/health4life/blob/main/Wiki-files/Use%20case%20update.jpeg)
