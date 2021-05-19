@@ -20,7 +20,16 @@ För att ta fram våra krav samt en prioriteringslista så har vi använt oss ut
 - utöka kaloriberäkning baserat på profildata(vikt, aktivitetsnivå, mål m.m.) och steg
 - Skapa en puls emulerande server
 - acceptera och avböja vänförfrågningar
--
+- beräkna hur många kalorier en individ med specifik data förbrukar per dag
+- kunna lägga till egen träning och intag av mat baserat på antal kalorier detta tillför eller bränner
+
+### C
+- ingen fördröjning i anslutningen mellan server och databas
+- utöka kaloriförbränning baserat på puls och steg tillsammans
+- kunna se vilka som kommer att delta under event
+### W
+- Platsspårning
+- Avslöja människors identitet baserat på sökning av användares mail
 
 ***
 
