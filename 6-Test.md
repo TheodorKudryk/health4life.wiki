@@ -9,6 +9,8 @@ Ideén med denna metod är att i slutändan producera en vattentät kod. De olik
 2. Skriv test som går igenom
 3. Förbättra testet så mycket det går
 
+
+
 ## Agile testing
 I detta projekt arbetar gruppen med scrum-projektmedtod. Scrum är en agil metod, därför bör även testerna följa det agila mönstret. Tanken med agil testning är att inte spendera för mycket tid på att skriva test, istället skriva bättre test. Ett test bör ses som ett moment i projektets utveckling och bör även hanteras som en egen use case. Istället för att hitta buggar att lösa bör man förhindra de i kodutvecklingen. En viktig del i agil testning är också samarbete och det faktum att alla bär ansvar för tester och att de är tillräckligt omfattande. 
 
