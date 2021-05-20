@@ -25,3 +25,6 @@ Javascript har flexibla variabeltyper vilket kan skapa svårigheter för att gen
 ## Testa HTML
 För HTML testning rekommenderas ramverket selenium webdrivers som installeras för valfri webdriver. Selenium-test bör skrivas samtidigt som filen som bör testas. Detta för att ta en komponent på en sida i taget. Testet kan självklart skrivas efteråt med, men det är inte rekommenderat. 
 Med selenium kan element på en HTML sida hittas samt event och values skickas till HTML-element. Ibland finns det preventiva åtgärder för ökad säkerhet mot att komma åt, till exempel, inloggningshantering genom google. Dessa delar kommer behöva hanteras utanför de automatiserade testerna. 
+
+## Mall Test User Case
+![](https://github.com/TheodorKudryk/health4life/blob/main/Wiki-files/testUC.png)
