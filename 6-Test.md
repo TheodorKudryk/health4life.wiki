@@ -8,7 +8,7 @@ Ideén med denna metod är att i slutändan producera en vattentät kod. De olik
 1. Skriv test som misslyckas
 2. Skriv test som går igenom
 3. Förbättra testet så mycket det går
-
+![](https://github.com/TheodorKudryk/health4life/blob/main/Wiki-files/tdd.png)
 
 
 ## Agile testing
