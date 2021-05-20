@@ -27,4 +27,4 @@ För HTML testning rekommenderas ramverket selenium webdrivers som installeras f
 Med selenium kan element på en HTML sida hittas samt event och values skickas till HTML-element. Ibland finns det preventiva åtgärder för ökad säkerhet mot att komma åt, till exempel, inloggningshantering genom google. Dessa delar kommer behöva hanteras utanför de automatiserade testerna. 
 
 ## Mall Test User Case
-![](https://github.com/TheodorKudryk/health4life/blob/main/Wiki-files/testUC.png)
+![](https://github.com/TheodorKudryk/health4life/blob/main/Wiki-files/testUC2.png)
