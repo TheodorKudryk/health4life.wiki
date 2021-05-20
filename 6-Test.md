@@ -14,3 +14,11 @@ I detta projekt arbetar gruppen med scrum-projektmedtod. Scrum är en agil metod
 
 ## Generell metod
 Den team-medlemmen som skriver en funktion kommer även ha huvudansvar för att skriva test för respektive kod-del. Diskussion både om hur tester bör genomföras, hur de har genomförst samt ifall man fastnat är mycket önskvärt. Test för olika delar av koden kommer finnas som use case i project backlog. 
+
+## Testa logik
+För funktioner i projektet som hanterar ren logik kommer ramverket Jest användas för javascript, JUnit för Java. Denna enhetstestning kan antingen skrivas innan, medan eller efter funktionen skrivs. Rekomenderat skrivs den före eller medans för att följa TDD. 
+Javascript har flexibla variabeltyper vilket kan skapa svårigheter för att genomföra sådana typer av test. Detta kan däremot förebyggas genom användning av attribut i HTML-element. Detta är ett exempel av många på hur man förebygger svagheter i ett javascript projekt utanför ett enhetstest.
+
+## Testa HTML
+För HTML testning rekommenderas ramverket selenium webdrivers som installeras för valfri webdriver. Selenium-test bör skrivas samtidigt som filen som bör testas. Detta för att ta en komponent på en sida i taget. Testet kan självklart skrivas efteråt med, men det är inte rekommenderat. 
+Med selenium kan element på en HTML sida hittas samt event och values skickas till HTML-element. Ibland finns det preventiva åtgärder för ökad säkerhet mot att komma åt, till exemple, inloggningshantering genom google. Dessa delar kommer behöva hanteras utanför de automatiserade testerna. 
